@@ -20,7 +20,7 @@ I enjoy developing clean and user-friendly interfaces, building reliable backend
 
 ### 🛒 E-commerce Specialist / Developer
 **NYDLA.org — Freelance**  
-*Aug 2026 – Present | Remote*
+*Aug 2026 – Sept 2026 | Remote*
 
 - Audited and improved a **BigCommerce** test storefront against a live e-commerce reference.
 - Tested homepage, navigation, PLP, PDP, mobile UX, Add to Cart, and cart workflows.
