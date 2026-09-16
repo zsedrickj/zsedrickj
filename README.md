@@ -11,7 +11,6 @@ I have experience working with **BigCommerce, WordPress, MERN Stack, Next.js, Fl
 
 I enjoy developing clean and user-friendly interfaces, building reliable backend systems, testing applications end-to-end, and solving technical problems.
 
-💼 Currently working as a **Freelance E-commerce Specialist/Developer**, where I work with BigCommerce storefront customization, product structures, UI/UX improvements, and storefront QA.
 
 🚀 I'm currently open to **Junior Developer, Full Stack Developer, Frontend Developer, Web Developer, E-commerce Developer, and Freelance opportunities**.
 
